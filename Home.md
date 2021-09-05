@@ -1,1 +1,1 @@
-Welcome to the sensornode wiki!
+Welcome to the sensor node wiki!
